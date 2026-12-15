@@ -1,0 +1,33 @@
+name: wayconet_app
+description: "Sistem Absensi dan Laporan Wayconet (CV Warajaya Solve Techindo)"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  dio: ^5.8.0+1
+  go_router: ^14.8.1
+  shared_preferences: ^2.5.3
+  geolocator: ^13.0.4
+  image_picker: ^1.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  fl_chart: ^0.70.2
+  intl: ^0.20.2
+  url_launcher: ^6.3.1
+  web: ^1.1.0
+  lucide_icons_flutter: ^4.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
